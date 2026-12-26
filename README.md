@@ -15,7 +15,7 @@ HML averaged 3.6% a year (Newey-West t = 2.25). Up to 1992, the year Fama and Fr
 
 That drop could still be chance. The 95% interval for the change is -8.9 to 3.3 points a year, so an unchanged premium is possible. Fama and French (2021) reached the same conclusion from average returns for 1963 to 2019.
 
-[Paper](https://sophia-ize-iyamu.pages.dev/assets/papers/OSI_Value_Premium_Study.pdf) | [Dashboard](https://sophia-ize-iyamu-quant.pages.dev/value-premium/) | [Notebook](value_premium_study.ipynb)
+[Report](https://sophia-ize-iyamu.pages.dev/assets/papers/OSI_Value_Premium_Study.pdf) | [Dashboard](https://sophia-ize-iyamu-quant.pages.dev/value-premium/) | [Notebook](value_premium_study.ipynb)
 
 ## Data
 
@@ -57,7 +57,7 @@ The years after 1992 are uneven. HML averaged 7.0% a year from 1993 to 2006, the
 
 I expect the future premium to be below the full-sample 3.6% a year. McLean and Pontiff (2016) studied 97 published return predictors, and portfolio returns were 58% lower after publication. The 55% drop in HML is close to that average.
 
-The authors of 2 studies argue that value investing isn't dead after the 2007 to 2020 loss. Arnott et al. (2021) attribute the loss to falling valuations of value stocks relative to growth stocks, and they consider value highly likely to outperform. Israel, Laursen and Richardson (2021) link it to a period when company fundamentals mattered less for stock prices. I'd need valuation and earnings data to test these explanations.
+The authors of 2 studies argue that value investing isn't dead after the 2007 to 2020 loss. Arnott et al. (2021) and Israel, Laursen and Richardson (2021) trace value's losses mainly to a widening valuation gap. As value stocks became cheaper relative to growth stocks, they underperformed. Arnott et al. called value highly likely to outperform growth in the years ahead. I'd need valuation and earnings data to test these explanations.
 
 ## Limitations
 
